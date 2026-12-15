@@ -36,6 +36,8 @@ Python also has extended documentation capability, called docstrings.
 
 Docstrings can be one line, or multiline. A docstring is a string literal used to document a
 module, class, or function.
+Python stores it in the documented object's `__doc__` attribute. A comment is ignored by Python's
+syntax.
 
 Python uses triple quotes at the beginning and end of the docstring:
 
