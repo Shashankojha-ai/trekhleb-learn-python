@@ -21,8 +21,8 @@ A SCOPE is a textual region of a Python program where a namespace is directly ac
 “Directly accessible” here means that an unqualified reference to a name attempts to find the name
 in the namespace.
 
-Although scopes are determined statically, they are used dynamically. At any time during execution,
-there are at least three nested scopes whose namespaces are directly accessible:
+Although scopes are determined statically, they are used dynamically. Inside a function, Python
+looks up an unqualified name in this order:
 - the innermost scope, which is searched first, contains the local names.
 - the scopes of any enclosing functions, which are searched starting with the nearest enclosing
 scope, contains non-local, but also non-global names.
